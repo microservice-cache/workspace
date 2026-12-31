@@ -1,8 +1,2 @@
-node0:
-  ip: 21.130.209.150
-  port: 36000
-node1:
-  ip: 21.130.209.230
-  port: 36000
 git_user: Nelson Cheung
 git_email: nelsoncheungsmile@gmail.com
